@@ -1,0 +1,10 @@
+sentence-transformers
+torch
+chromadb
+ollama
+fastapi
+uvicorn[standard]
+pydantic
+requests
+numpy
+psutil
